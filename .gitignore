@@ -1,0 +1,4 @@
+build/
+mastermind
+*.log
+__pycache__/
